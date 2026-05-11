@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>I'm Sorry Sweetie 🌹</title>
+    <style>
+        body {
+            background: #000;
+            color: white;
+            text-align: center;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        .meme-character {
+            width: 300px;
+            border: 5px solid #ff0055;
+            border-radius: 20px;
+            box-shadow: 0 0 20px #ff0055;
+            animation: shake 0.5s infinite;
+        }
+        @keyframes shake {
+            0% { transform: rotate(0deg); }
+            25% { transform: rotate(5deg) scale(1.1); }
+            50% { transform: rotate(0eg); }
+            75% { transform: rotate(-5deg) scale(1.1); }
+            100% { transform: rotate(0deg); }
+        }
+        .sorry-text {
+            font-size: 3rem;
+            color: #ff0055;
+            text-shadow: 2px 2px #fff;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        .lyrics {
+            font-size: 1.5rem;
+            color: #fce303;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <video class="meme-character" autoplay loop muted>
+        <source src="رابط_الفيديو_هنا.mp4" type="video/mp4">
+    </video>
+
+    <div class="sorry-text">I'M SORRY SWEETIE! 🥺</div>
+    <div class="lyrics">🎶 بوم بوم بوم.. منك ما جاني نوم 🎶</div>
+
+    <audio id="memeSong" loop>
+        <source src="رابط_الأغنية_بوم_بوم.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        // الأغنية تبدأ بمجرد الضغط في أي مكان بالشاشة (بسبب سياسة المتصفحات)
+        document.body.addEventListener('click', function() {
+            var audio = document.getElementById('memeSong');
+            audio.play();
+        });
+    </script>
+</body>
+</html>
